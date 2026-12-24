@@ -30,7 +30,7 @@
 ### 使用方法
 
 1. **建工作台**：需要 Muse 订阅。把 `INSTALL_PROMPT.md` 里的提示词整段复制，发给你的 Muse，它会把工作台建好并实际验证。
-2. **接消息来源**：工作台本身只是收件箱。把 `CRON_TEMPLATE.md` 里的每小时监控任务模板发给 Muse 建成定时任务，来源换成你自己关注的（官方号、GitHub、社区等）。任务每轮把新消息逐条写入工作台，对话里只报一句新增几条。
+2. **接消息来源**：工作台本身只是收件箱。把 `CRON_TEMPLATE.md` 里的每小时监控任务模板发给 Muse 建成定时任务，来源换成你自己关注的（X 官方号、GitHub、Reddit 和中文社区、AIHOT 精选补漏等，完整清单见 `SOURCES.md`）。任务每轮把新消息逐条写入工作台，对话里只报一句新增几条。
 3. **日常使用**：打开工作台，先看未读，扫颜色分类型；点开卡片看条件和坑；值得发的点星标收藏，文案一键复制；处理完标已处理。想找旧消息用搜索或筛选。
 
 ### 条件和坑
@@ -62,7 +62,7 @@ Monitoring results buried in chat history are hard to scan and easy to lose. Thi
 ### How to use
 
 1. **Create the workbench**: requires a Muse subscription. Copy the whole prompt in `INSTALL_PROMPT.md` and send it to your Muse; it will build the space and verify it works.
-2. **Connect a message source**: the workbench is just an inbox. Use the hourly monitoring template in `CRON_TEMPLATE.md` to create a scheduled task, swapping in the sources you follow (official accounts, GitHub, communities). Each run writes new messages into the workbench and reports one short line in chat.
+2. **Connect a message source**: the workbench is just an inbox. Use the hourly monitoring template in `CRON_TEMPLATE.md` to create a scheduled task, swapping in the sources you follow (X official accounts, GitHub, Reddit and Chinese communities, AIHOT picks as a backstop; full list in `SOURCES.md`). Each run writes new messages into the workbench and reports one short line in chat.
 3. **Daily use**: open the workbench, scan unread cards by color, expand a card to check conditions and pitfalls, star what is worth posting, copy the post text in one tap, and mark items done when handled. Use search and filters to find older messages.
 
 ### Conditions and pitfalls
