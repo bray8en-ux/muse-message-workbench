@@ -2,7 +2,7 @@
 
 [中文](#中文) · [English](#english)
 
-![工作台示意](assets/preview.png)
+![工作台示意](assets/preview.svg)
 
 ## 中文
 
